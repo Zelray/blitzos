@@ -1,6 +1,6 @@
 <div align="center">
   <h1>BlitzOS</h1>
-  <p><b>Run Claude Code in the cloud with full context of your work (go close your laptop!). Try at <a href="https://blitzos.com">blitzos.com</a></b></p>
+  <p><b>Run Claude Code in the cloud with all your repos and files (go close your laptop!). Try at <a href="https://blitzos.com">blitzos.com</a></b></p>
 
   [![Website](https://img.shields.io/badge/blitzos.com-website-black)](https://blitzos.com)
   [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/v3vQdAgPq6)
